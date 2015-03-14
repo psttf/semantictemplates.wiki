@@ -2,9 +2,9 @@
 
 Пример состоит из:
 
- * [http://code.google.com/p/semantictemplates/source/browse/src/main/resources/ontology.owl?repo=example файла онтологии];
- * [http://code.google.com/p/semantictemplates/source/browse/src/main/resources/data.rdf?repo=example файла с данными];
- * приложения, использующего шаблоны для генерации текстового представления данных на основе онтологии, основной код содержится в файле по [http://code.google.com/p/semantictemplates/source/browse/src/main/scala/org/purl/psnet/semanticWebApp/templates/App.scala?repo=example данной ссылке].
+ * [[http://code.google.com/p/semantictemplates/source/browse/src/main/resources/ontology.owl?repo=example|файла онтологии]];
+ * [[http://code.google.com/p/semantictemplates/source/browse/src/main/resources/data.rdf?repo=example|файла с данными]];
+ * приложения, использующего шаблоны для генерации текстового представления данных на основе онтологии, основной код содержится в файле по [[http://code.google.com/p/semantictemplates/source/browse/src/main/scala/org/purl/psnet/semanticWebApp/templates/App.scala?repo=example|данной ссылке]].
 
 Для запуска примера слудует загрузить код приложения и из корневой папки выполнить команду
 {{{
